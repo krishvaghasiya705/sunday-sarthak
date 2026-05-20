@@ -17,6 +17,9 @@ export default defineConfig({
     tailwindcss(),
     netlify(),
   ],
+  ssr: {
+    noExternal: ["gsap"],
+  },
   resolve: {
     alias: {
       "@": "/src",

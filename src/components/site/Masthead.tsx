@@ -21,7 +21,7 @@ export function Masthead() {
       <div className="rule-double mx-6" />
       <div className="mx-auto max-w-[1400px] px-6 pt-6 text-center">
         <Link to="/" className="block">
-          <h1 className="font-serif-editorial text-[clamp(2.5rem,9vw,8rem)] font-black leading-[0.85] tracking-tight">
+          <h1 className="font-serif-editorial text-[clamp(2.5rem,9vw,8rem)] font-black leading-[1.2] tracking-tight">
             The Sunday <span className="italic">Sarthak</span>
           </h1>
           <p className="font-cormorant mt-2 text-base italic md:text-lg" style={{ color: "var(--ink-soft)" }}>
