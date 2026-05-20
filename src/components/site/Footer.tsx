@@ -26,9 +26,10 @@ export function Footer() {
           <div>
             <h4 className="font-display text-xl uppercase tracking-widest">Telegraph</h4>
             <ul className="mt-4 space-y-1 font-mono-ed text-sm">
-              <li><a href="https://youtube.com" className="hover:underline">YouTube</a></li>
-              <li><a href="https://instagram.com" className="hover:underline">Instagram</a></li>
-              <li><a href="https://twitter.com" className="hover:underline">X / Twitter</a></li>
+              <li><a href="https://www.youtube.com/@SundaySarthak" className="hover:underline">YouTube</a></li>
+              <li><a href="https://www.instagram.com/sundaysarthak/" className="hover:underline">Instagram</a></li>
+              <li><a href="https://x.com/sundaysarthak" className="hover:underline">X / Twitter</a></li>
+              <li><a href="https://www.facebook.com/sundaysarthak/" className="hover:underline">Facebook</a></li>
               <li><Link to="/contact" className="hover:underline">Letters to Editor</Link></li>
             </ul>
           </div>
