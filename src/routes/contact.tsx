@@ -79,10 +79,11 @@ function ContactPage() {
           <div className="bg-ink p-6 text-paper" style={{ background: "var(--ink)", color: "var(--paper)" }}>
             <h3 className="font-display text-2xl uppercase tracking-widest">Telegraph</h3>
             <ul className="font-cormorant mt-3 space-y-2 text-lg italic opacity-90">
-              <li>YouTube · <span className="underline">@itsundaysarthak</span></li>
-              <li>Instagram · <span className="underline">@its.sunday.sarthak</span></li>
+              <li>YouTube · <span className="underline">@SundaySarthak</span></li>
+              <li>Instagram · <span className="underline">@sundaysarthak</span></li>
               <li>X / Twitter · <span className="underline">@sundaysarthak</span></li>
-              <li>Email · <span className="underline">letters@sundaysarthak.in</span></li>
+              <li>Facebook · <span className="underline">@sundaysarthak</span></li>
+              <li>Email · <span className="underline">connect@sarthakgoswami.com</span></li>
             </ul>
           </div>
           <div className="border-2 p-6" style={{ borderColor: "var(--ink)" }}>
