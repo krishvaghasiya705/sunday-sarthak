@@ -136,3 +136,10 @@
   @keyframes glitch-x { 0%,100%{transform:translate(0)} 20%{transform:translate(-2px,1px)} 40%{transform:translate(2px,-1px)} 60%{transform:translate(-1px,-2px)} 80%{transform:translate(1px,2px)} }
   .glitch-anim { animation: glitch-x 2.6s infinite steps(2); }
 }
+
+
+[data-w] {
+  display: inline-block;
+  transform: translateY(0%);
+  opacity: 1;
+}

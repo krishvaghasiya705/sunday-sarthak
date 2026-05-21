@@ -20,10 +20,37 @@ function Home() {
   const ref = useReveal<HTMLDivElement>();
   const heroTitle = useRef<HTMLHeadingElement>(null);
 
+  // useEffect(() => {
+  //   if (!heroTitle.current) return;
+  //   const words = heroTitle.current.querySelectorAll("[data-w]");
+  //   gsap.from(words, { y: "120%", opacity: 0, stagger: 0.08, duration: 1.2, ease: "power4.out", delay: 0.4 });
+  // }, []);
+
   useEffect(() => {
     if (!heroTitle.current) return;
-    const words = heroTitle.current.querySelectorAll("[data-w]");
-    gsap.from(words, { y: "120%", opacity: 0, stagger: 0.08, duration: 1.2, ease: "power4.out", delay: 0.4 });
+
+    const ctx = gsap.context(() => {
+      const words = heroTitle.current?.querySelectorAll("[data-w]");
+
+      gsap.fromTo(
+        words,
+        {
+          yPercent: 120,
+          opacity: 0,
+        },
+        {
+          yPercent: 0,
+          opacity: 1,
+          stagger: 0.08,
+          duration: 1.2,
+          ease: "power4.out",
+          delay: 0.4,
+          clearProps: "all",
+        }
+      );
+    }, heroTitle);
+
+    return () => ctx.revert();
   }, []);
 
   const lead = featuredVideos[0];
@@ -39,7 +66,7 @@ function Home() {
         </div>
         <div className="relative z-10 mx-auto grid max-w-[1400px] grid-cols-12 gap-6 px-6 py-12 md:py-20">
           <div className="col-span-12 lg:col-span-8">
-            <div className="font-mono-ed mb-6 flex items-center gap-3 text-xs uppercase tracking-[0.3em]">
+            <div className="font-mono-ed mb-6 flex items-center gap-3 text-xs uppercase tracking-[0.3em] flex-wrap lg:flex-nowrap">
               <span className="bg-ink-red px-2 py-1 text-paper" style={{ background: "var(--ink-red)", color: "var(--paper)" }}>Lead Story</span>
               <span style={{ color: "var(--ink-soft)" }}>Sunday Edition · 12 min read</span>
             </div>

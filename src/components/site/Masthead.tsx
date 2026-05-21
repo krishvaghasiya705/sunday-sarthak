@@ -13,7 +13,7 @@ export function Masthead() {
   const today = new Date().toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
   return (
     <header className="relative z-40 border-b" style={{ borderColor: "var(--ink)" }}>
-      <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-2 font-mono-ed text-[11px] uppercase tracking-[0.2em]">
+      <div className="mx-auto flex max-w-[1400px] items-center justify-center lg:justify-between px-6 py-2 font-mono-ed text-[11px] uppercase tracking-[0.2em] flex-wrap lg:flex-nowrap">
         <span>Vol. MMXXVI · No. 047</span>
         <span className="hidden sm:block">{today}</span>
         <span>Price · Free / Always</span>
@@ -30,22 +30,24 @@ export function Masthead() {
         </Link>
       </div>
       <div className="rule-double mx-6 mt-6" />
-      <nav className="mx-auto max-w-[1400px] overflow-x-auto px-6">
-        <ul className="flex items-center justify-center gap-1 py-2 md:gap-2">
-          {nav.map((n) => (
-            <li key={n.to}>
-              <Link
-                to={n.to}
-                className="font-display block px-4 py-2 text-base uppercase tracking-[0.18em] hover-ink"
-                activeProps={{ style: { background: "var(--ink)", color: "var(--paper)" } }}
-                activeOptions={{ exact: n.to === "/" }}
-              >
-                {n.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
+      <div className="mx-auto max-w-[1400px] overflow-x-auto px-6">
+        <nav className="w-full overflow-y-hidden flex justify-start items-start">
+          <ul className="flex items-center justify-center gap-1 py-2 md:gap-2">
+            {nav.map((n) => (
+              <li key={n.to}>
+                <Link
+                  to={n.to}
+                  className="font-display block px-4 py-2 text-base uppercase tracking-[0.18em] hover-ink whitespace-nowrap"
+                  activeProps={{ style: { background: "var(--ink)", color: "var(--paper)" } }}
+                  activeOptions={{ exact: n.to === "/" }}
+                >
+                  {n.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
       <div className="ink-divider mx-0" />
     </header>
   );
